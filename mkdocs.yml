@@ -1,0 +1,103 @@
+site_name: Hello Transformer
+site_description: 动画图解、一键运行的 Transformer 教程
+site_author: Hello Transformer Team
+site_url: https://hello-transformer.com
+
+repo_name: hello-transformer
+repo_url: https://github.com/hello-transformer
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+
+nav:
+  - 首页: index.md
+  - 第一阶段：基础:
+    - 第一章：深度学习基础:
+      - 概述: ch01_fundamentals/README.md
+      - 神经网络基础: ch01_fundamentals/neural_network.md
+      - 反向传播算法: ch01_fundamentals/backpropagation.md
+      - 梯度下降优化: ch01_fundamentals/gradient_descent.md
+    - 第二章：注意力机制:
+      - 概述: ch02_attention/README.md
+      - 2.1 什么是 Attention: ch02_attention/principle/intro.md
+      - 2.2 手算 Attention: ch02_attention/principle/hand_calculation.md
+      - 2.3 矩阵运算图解: ch02_attention/principle/matrix_explain.md
+      - Attention 实现: ch02_attention/attention_implementation.md
+    - 第三章：序列到序列模型:
+      - 概述: ch03_seq2seq/README.md
+      - Encoder-Decoder 架构: ch03_seq2seq/encoder_decoder.md
+      - Seq2Seq 实现: ch03_seq2seq/seq2seq_implementation.md
+  - 第二阶段：核心:
+    - 第四章：Transformer 架构:
+      - 概述: ch04_transformer/README.md
+      - 4.1 Transformer 是什么: ch04_transformer/principle/01_what_is_transformer.md
+      - 4.2 Encoder 详解: ch04_transformer/principle/encoder_explain.md
+      - 4.3 Decoder 详解: ch04_transformer/principle/decoder_explain.md
+      - 4.4 残差与 LayerNorm: ch04_transformer/principle/residual_layernorm.md
+      - 4.5 简化代码实现: ch04_transformer/principle/simple_code.md
+      - 位置编码: ch04_transformer/positional_encoding.md
+      - Transformer 实现: ch04_transformer/transformer_implementation.md
+    - 第五章：Self-Attention 详解:
+      - 概述: ch05_self_attention/README.md
+      - 5.1 什么是 Attention: ch05_self_attention/principle/01_what_is_attention.md
+      - 5.2 手动计算 Attention: ch05_self_attention/principle/simple_example.md
+      - 5.3 图解矩阵运算: ch05_self_attention/principle/matrix_visualization.md
+      - 5.4 QKV 的本质: ch05_self_attention/principle/qkv本质.md
+      - 5.5 代码实现: ch05_self_attention/principle/code_implementation.md
+      - Self-Attention 实现: ch05_self_attention/implementation.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+plugins:
+  - search:
+      language: zh
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/hello-transformer
+
+copyright: Copyright &copy; 2024 Hello Transformer Team
